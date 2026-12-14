@@ -1,0 +1,134 @@
+[
+  {
+    "id": "food-aid",
+    "icon": "basket",
+    "title": {
+      "ms": "Bantuan Bakul Makanan Asas",
+      "en": "Essential Food Basket Aid",
+      "ta": "அடிப்படை உணவுப் பொதி உதவி",
+      "zh": "基本食物篮援助"
+    },
+    "description": {
+      "ms": "Bekalan beras, minyak masak, gula, tepung, susu bayi dan barangan dapur kering untuk keluarga yang terputus bekalan makanan.",
+      "en": "Rice, cooking oil, sugar, flour, infant formula, and dry groceries for families facing food insecurity.",
+      "ta": "உணவுப் பற்றாக்குறையை எதிர்கொள்ளும் குடும்பங்களுக்கு அரிசி, சமையல் எண்ணெய், சர்க்கரை, மாவு மற்றும் குழந்தை பால்.",
+      "zh": "为面临断粮困境的家庭提供白米、食油、白糖、面粉、婴儿奶粉及干粮。"
+    },
+    "eligibility": {
+      "ms": "Keluarga B40, ibu tunggal, warga emas tiada pendapatan tetap atau hilang pekerjaan.",
+      "en": "B40 families, single mothers, seniors without fixed income, or recently unemployed individuals.",
+      "ta": "B40 குடும்பங்கள், தனித்து வாழும் தாய்மார்கள், நிலையான வருமானம் இல்லாத முதியவர்கள்.",
+      "zh": "B40 低收入家庭、单亲妈妈、无固定收入长者或近期失业者。"
+    }
+  },
+  {
+    "id": "medical-aid",
+    "icon": "heart-pulse",
+    "title": {
+      "ms": "Bantuan Perubatan & Kesihatan",
+      "en": "Medical & Healthcare Aid",
+      "ta": "மருத்துவம் & சுகாதார உதவி",
+      "zh": "医疗与健康援助"
+    },
+    "description": {
+      "ms": "Sokongan pembelian kerusi roda, katil pesakit, lampin dewasa, susu khas, serta bantuan kos rawatan kritikal atau pengangkutan ke hospital.",
+      "en": "Support for wheelchairs, hospital beds, adult diapers, special nutrition milk, critical treatment costs, or hospital transport.",
+      "ta": "சக்கர நாற்காலிகள், நோயாளி படுக்கைகள், பெரியவர்களுக்கான டயப்பர்கள், சிறப்பு பால் மற்றும் மருத்துவமனை போக்குவரத்து உதவி.",
+      "zh": "资助轮椅、病床、成人纸尿片、特殊营养奶、重症医疗费或往返医院交通。"
+    },
+    "eligibility": {
+      "ms": "Pesakit terlantar, OKU, warga emas dan pesakit kronik yang memerlukan peralatan sokongan.",
+      "en": "Bedridden patients, OKU, senior citizens, and chronic patients requiring medical equipment.",
+      "ta": "படுக்கையில் உள்ள நோயாளிகள், மாற்றுத்திறனாளிகள், முதியவர்கள் மற்றும் நாள்பட்ட நோயாளிகள்.",
+      "zh": "卧床病患、残障人士（OKU）、长者及急需医疗器材的慢性病患者。"
+    }
+  },
+  {
+    "id": "education-aid",
+    "icon": "book-open",
+    "title": {
+      "ms": "Bantuan Pendidikan & Persekolahan",
+      "en": "Education & Schooling Aid",
+      "ta": "கல்வி & பள்ளி உதவி",
+      "zh": "教育与开学援助"
+    },
+    "description": {
+      "ms": "Pakaian seragam sekolah, beg, kasut, alat tulis, yuran tuisyen serta peranti pembelajaran asas untuk anak-anak keluarga kurang berkemampuan.",
+      "en": "School uniforms, bags, shoes, stationery, tuition support, and basic learning devices for children from low-income families.",
+      "ta": "குறைந்த வருமானம் கொண்ட குடும்பக் குழந்தைகளுக்கு பள்ளி சீருடை, புத்தகப் பை, காலணிகள் மற்றும் கல்வி உபகரணங்கள்.",
+      "zh": "为低收入家庭学童提供校服、书包、校鞋、文具、补习费及基本学习设备。"
+    },
+    "eligibility": {
+      "ms": "Pelajar sekolah rendah & menengah daripada keluarga berpendapatan rendah atau anak yatim.",
+      "en": "Primary & secondary students from low-income households or orphans.",
+      "ta": "குறைந்த வருமானம் கொண்ட குடும்பங்களைச் சேர்ந்த ஆரம்ப மற்றும் இடைநிலைப் பள்ளி மாணவர்கள் அல்லது அனாதைகள்.",
+      "zh": "来自低收入家庭的中小学生或孤儿。"
+    }
+  },
+  {
+    "id": "elderly-oku",
+    "icon": "hand-heart",
+    "title": {
+      "ms": "Penjagaan Warga Emas & OKU",
+      "en": "Elderly & OKU Care Support",
+      "ta": "முதியோர் & மாற்றுத்திறனாளி பராமரிப்பு",
+      "zh": "独居长者与残障关怀"
+    },
+    "description": {
+      "ms": "Lawatan berkala, bantuan pembersihan rumah, penghantaran makanan bermasak dan pemantauan kebajikan warga emas yang tinggal bersendirian.",
+      "en": "Regular home visits, house cleaning, cooked meal delivery, and welfare checks for seniors living alone.",
+      "ta": "தனியாக வாழும் முதியவர்களுக்குத் தொடர் இல்ல வருகை, வீடு சுத்தம் செய்தல் மற்றும் சமைத்த உணவு வழங்குதல்.",
+      "zh": "为独居长者提供定期探访、居家清洁、热食派送及生活福祉跟进。"
+    },
+    "eligibility": {
+      "ms": "Warga emas sebatang kara, uzur atau pemegang kad OKU tanpa penjaga tetap.",
+      "en": "Elderly living alone, frail seniors, or OKU cardholders without full-time caregivers.",
+      "ta": "தனியாக வாழும் முதியவர்கள், நலிந்த முதியவர்கள் அல்லது நிரந்தரப் பராமரிப்பாளர் இல்லாத OKU அட்டைதாரர்கள்.",
+      "zh": "独居或体弱长者，以及缺乏全职看护的 OKU 持卡人。"
+    }
+  },
+  {
+    "id": "emergency-relief",
+    "icon": "shield-alert",
+    "title": {
+      "ms": "Bantuan Kecemasan & Bencana",
+      "en": "Emergency & Disaster Relief",
+      "ta": "அவசர & பேரிடர் நிவாரணம்",
+      "zh": "紧急救灾与突发援助"
+    },
+    "description": {
+      "ms": "Tindak balas pantas untuk mangsa banjir, kebakaran rumah, atau krisis mendadak termasuk kit kebersihan, tilam, selimut dan makanan segera.",
+      "en": "Rapid response for flood victims, house fires, or sudden crises including hygiene kits, mattresses, blankets, and ready meals.",
+      "ta": "வெள்ளம், தீ விபத்து அல்லது திடீர் நெருக்கடியால் பாதிக்கப்பட்டவர்களுக்கு உடனடி உணவு, மெத்தை மற்றும் சுகாதாரப் பொதிகள்.",
+      "zh": "针对水灾、火灾或突发危机的快速救援，提供卫生包、床褥、棉被及即食餐。"
+    },
+    "eligibility": {
+      "ms": "Mangsa bencana alam, kebakaran atau kecemasan yang disahkan oleh ketua komuniti / pihak berkuasa.",
+      "en": "Victims of natural disasters, fires, or emergencies verified by community leaders or authorities.",
+      "ta": "சமூகத் தலைவர்கள் அல்லது அதிகாரிகளால் உறுதிப்படுத்தப்பட்ட பேரிடர் அல்லது தீ விபத்து பாதித்தவர்கள்.",
+      "zh": "经社区领袖或相关当局核实的灾害、火灾或紧急事故受灾户。"
+    }
+  },
+  {
+    "id": "housing-utility",
+    "icon": "home",
+    "title": {
+      "ms": "Sokongan Sewa & Bil Utiliti Tertunggak",
+      "en": "Rent & Utility Arrears Support",
+      "ta": "வாடகை & மின்சார/தண்ணீர் கட்டண உதவி",
+      "zh": "房租与水电欠费应急援助"
+    },
+    "description": {
+      "ms": "Bantuan sekali beri (one-off) bagi mengelakkan pemotongan elektrik/air atau pengusiran rumah sementara permohonan agensi kerajaan diproses.",
+      "en": "One-off relief to prevent water/electricity disconnection or eviction while government agency applications are being processed.",
+      "ta": "அரசு உதவி விண்ணப்பம் பரிசீலனையில் இருக்கும்போது மின்சாரம்/நீர் துண்டிப்பு அல்லது வீட்டு வெளியேற்றத்தைத் தடுக்க ஒருமுறை உதவி.",
+      "zh": "一次性紧急补贴，在等待政府援助审批期间防止家庭被断水断电或驱逐。"
+    },
+    "eligibility": {
+      "ms": "Keluarga B40 dengan notis tunggakan rasmi dan tanggungan anak kecil atau pesakit kronik.",
+      "en": "B40 families with official arrears notices and young children or chronic patients at home.",
+      "ta": "அதிகாரப்பூர்வ நிலுவை அறிவிப்பு மற்றும் சிறிய குழந்தைகள் அல்லது நோயாளிகள் உள்ள B40 குடும்பங்கள்.",
+      "zh": "持有正式欠费通知、且家有幼童或慢性病患者的 B40 家庭。"
+    }
+  }
+]

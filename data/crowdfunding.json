@@ -1,0 +1,81 @@
+[
+  {
+    "id": "camp-perubatan-pakcik-razak",
+    "category": {
+      "ms": "Perubatan & Warga Emas",
+      "en": "Medical & Elderly",
+      "ta": "மருத்துவம் & முதியோர்",
+      "zh": "医疗与长者关怀"
+    },
+    "title": {
+      "ms": "Tabung Katil Pesakit & Susu Khas Warga Emas Terlantar",
+      "en": "Hospital Beds & Special Nutrition Fund for Bedridden Seniors",
+      "ta": "படுக்கையில் உள்ள முதியவர்களுக்கான படுக்கை & சிறப்பு பால் நிதி",
+      "zh": "卧床长者病床与特殊营养奶基金"
+    },
+    "description": {
+      "ms": "Mengumpul dana bagi membekalkan 15 unit katil hospital boleh laras, tilam anti-luka dan bekalan susu khas 3 bulan untuk warga emas terlantar di sekitar Selangor.",
+      "en": "Raising funds to provide 15 adjustable hospital beds, anti-bedsore mattresses, and 3 months of special nutrition milk for bedridden seniors across Selangor.",
+      "ta": "சிலாங்கூர் முழுவதும் படுக்கையில் உள்ள முதியவர்களுக்கு 15 மருத்துவமனை படுக்கைகள் மற்றும் 3 மாத சிறப்பு பால் வழங்க நிதி திரட்டப்படுகிறது.",
+      "zh": "筹募善款为雪兰莪州内卧床长者添购 15 张可调式医疗病床、防褥疮气垫及 3 个月的特殊营养奶。"
+    },
+    "raisedRM": 18450,
+    "targetRM": 25000,
+    "donorsCount": 214,
+    "updates": [
+      {
+        "date": "2026-12-12",
+        "text": {
+          "ms": "10 daripada 15 katil hospital telah berjaya dihantar ke rumah pesakit di Klang dan Rawang.",
+          "en": "10 out of 15 hospital beds have been delivered to patients' homes in Klang and Rawang.",
+          "ta": "15 மருத்துவமனை படுக்கைகளில் 10 கிள்ளான் மற்றும் ரவாங்கில் உள்ள நோயாளிகளின் வீடுகளுக்கு வழங்கப்பட்டுள்ளன.",
+          "zh": "15 张医疗病床中的 10 张已顺利送抵巴生与万挠病患家中。"
+        }
+      },
+      {
+        "date": "2026-12-05",
+        "text": {
+          "ms": "Penghantaran fasa pertama 48 tin susu khas dan lampin dewasa selesai diagihkan.",
+          "en": "First batch of 48 tins of special nutrition milk and adult diapers distributed.",
+          "ta": "முதல் கட்டமாக 48 டின் சிறப்பு பால் மற்றும் பெரியவர் டயப்பர்கள் விநியோகிக்கப்பட்டன.",
+          "zh": "第一批 48 罐特殊营养奶及成人纸尿片已全数派发。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "camp-bakul-2027",
+    "category": {
+      "ms": "Bekalan Makanan",
+      "en": "Food Security",
+      "ta": "உணவுப் பாதுகாப்பு",
+      "zh": "粮食援助"
+    },
+    "title": {
+      "ms": "Dana Kecemasan Bakul Makanan Suku Pertama 2027",
+      "en": "Q1 2027 Emergency Food Basket Fund",
+      "ta": "2027 முதல் காலாண்டு அவசர உணவுப் பொதி நிதி",
+      "zh": "2027 年第一季度紧急食物篮基金"
+    },
+    "description": {
+      "ms": "Memastikan bekalan berterusan untuk 300 keluarga berpendapatan rendah sepanjang Januari hingga Mac 2027 (RM120 setiap pek makanan keluarga).",
+      "en": "Ensuring continuous food supply for 300 low-income families from January to March 2027 (RM120 per family food pack).",
+      "ta": "ஜனவரி முதல் மார்ச் 2027 வரை 300 குறைந்த வருமானம் கொண்ட குடும்பங்களுக்கு தொடர்ச்சியான உணவுப் பொருட்கள் வழங்கல் (ஒரு பொதி RM120).",
+      "zh": "确保 2027 年 1 月至 3 月期间 300 户低收入家庭的粮食供应不中断（每份家庭食物篮 RM120）。"
+    },
+    "raisedRM": 22800,
+    "targetRM": 36000,
+    "donorsCount": 318,
+    "updates": [
+      {
+        "date": "2026-12-10",
+        "text": {
+          "ms": "Tempahan borong beras dan minyak masak bagi 150 keluarga pertama telah disahkan dengan pembekal tempatan.",
+          "en": "Wholesale order of rice and cooking oil for the first 150 families confirmed with local suppliers.",
+          "ta": "முதல் 150 குடும்பங்களுக்கான அரிசி மற்றும் சமையல் எண்ணெய் மொத்த ஆர்டர் உறுதி செய்யப்பட்டது.",
+          "zh": "已向本地供应商确认首批 150 户家庭的白米与食油批发订单。"
+        }
+      }
+    ]
+  }
+]

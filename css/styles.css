@@ -1,0 +1,184 @@
+/* ==========================================================================
+   MyKasihCare — Bootstrap 5 Warm & Elderly-Friendly Theme Overrides
+   ========================================================================== */
+
+:root {
+  --bs-body-bg: #FAF8F4;
+  --bs-body-color: #212529;
+  --bs-primary: #1B5E4A;
+  --bs-primary-rgb: 27, 94, 74;
+  --bs-link-color: #1B5E4A;
+  --bs-link-hover-color: #134637;
+  --bs-border-color: #DED8CE;
+  --mk-warm-accent: #B45309;
+  --mk-soft-green: #EAF2EE;
+  --mk-soft-warm: #FDF3E7;
+}
+
+html {
+  font-size: 18px;
+}
+
+html[data-text-size="large"] {
+  font-size: 20px;
+}
+
+html[data-text-size="xlarge"] {
+  font-size: 22px;
+}
+
+body {
+  font-family: "Source Sans 3", "Noto Sans Tamil", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.utility-bar {
+  background-color: #EFEAE1;
+  border-bottom: 1px solid #DDD6CA;
+  font-size: 0.85rem;
+}
+
+#site-header {
+  display: contents;
+}
+
+.lang-select {
+  min-height: 36px;
+  width: auto;
+  font-weight: 600;
+}
+
+.navbar-brand-title {
+  font-weight: 700;
+  color: var(--bs-primary);
+  line-height: 1.15;
+}
+
+.navbar-brand-sub {
+  font-size: 0.75rem;
+  color: #5C6560;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 600;
+  color: #2B302D;
+  padding: 0.5rem 0.7rem;
+  border-radius: 0.375rem;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: var(--mk-soft-green);
+  color: var(--bs-primary);
+}
+
+.navbar-nav .nav-link.active {
+  background-color: var(--bs-primary);
+  color: #FFFFFF;
+}
+
+.btn-primary {
+  --bs-btn-bg: #1B5E4A;
+  --bs-btn-border-color: #1B5E4A;
+  --bs-btn-hover-bg: #134637;
+  --bs-btn-hover-border-color: #134637;
+  --bs-btn-active-bg: #0F392C;
+  --bs-btn-active-border-color: #0F392C;
+  font-weight: 600;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #1B5E4A;
+  --bs-btn-border-color: #1B5E4A;
+  --bs-btn-hover-bg: #1B5E4A;
+  --bs-btn-hover-border-color: #1B5E4A;
+  font-weight: 600;
+}
+
+.btn-warm {
+  background-color: var(--mk-warm-accent);
+  border-color: var(--mk-warm-accent);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.btn-warm:hover,
+.btn-warm:focus {
+  background-color: #92400E;
+  border-color: #92400E;
+  color: #FFFFFF;
+}
+
+.hero-banner {
+  background-color: #F2EDE4;
+  border-bottom: 1px solid #DED8CE;
+}
+
+.page-header {
+  background-color: #F2EDE4;
+  border-bottom: 1px solid #DED8CE;
+  padding-block: 2rem;
+}
+
+.eyebrow-label {
+  color: var(--mk-warm-accent);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.card {
+  border-color: #DED8CE;
+  box-shadow: 0 1px 4px rgba(33, 37, 41, 0.05);
+}
+
+.bg-soft-green {
+  background-color: var(--mk-soft-green);
+  color: #1B5E4A;
+}
+
+.bg-soft-warm {
+  background-color: var(--mk-soft-warm);
+  color: #92400E;
+}
+
+.form-control,
+.form-select {
+  border-color: #BFC5C0;
+  min-height: 48px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #1B5E4A;
+  box-shadow: 0 0 0 0.2rem rgba(27, 94, 74, 0.2);
+}
+
+.site-footer {
+  background-color: #222925;
+  color: #E5E0D8;
+}
+
+.site-footer a {
+  color: #D8D2C7;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 3px solid var(--mk-warm-accent);
+  outline-offset: 2px;
+}

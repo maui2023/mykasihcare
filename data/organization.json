@@ -1,0 +1,174 @@
+{
+  "name": "MyKasihCare",
+  "fullName": "MyKasehCare Amal Team",
+  "registrationNo": "PPM-014-10-2024 (Contoh / Sample)",
+  "tagline": {
+    "ms": "Menghulur Kasih, Membina Harapan Bersama Komuniti",
+    "en": "Extending Care, Building Hope Together with the Community",
+    "ta": "அன்பைப் பகிர்ந்து, சமூகத்துடன் நம்பிக்கையைக் கட்டியெழுப்புவோம்",
+    "zh": "传递关爱，与社区携手共筑希望"
+  },
+  "heroDescription": {
+    "ms": "Pasukan kebajikan komuniti yang menyalurkan bantuan makanan, perubatan, pendidikan dan sokongan kecemasan kepada keluarga B40, warga emas, serta golongan yang memerlukan di seluruh Malaysia.",
+    "en": "A community welfare team delivering food aid, medical support, education assistance, and emergency relief to B40 families, senior citizens, and vulnerable groups across Malaysia.",
+    "ta": "மலேசியா முழுவதும் உள்ள B40 குடும்பங்கள், மூத்த குடிமக்கள் மற்றும் தேவைப்படுபவர்களுக்கு உணவு, மருத்துவம், கல்வி மற்றும் அவசர உதவிகளை வழங்கும் சமூக நலக் குழு.",
+    "zh": "致力于为全马 B40 家庭、长者及弱势群体提供食物援助、医疗支持、教育补助及紧急救援的社区慈善团队。"
+  },
+  "aboutDescription": {
+    "ms": "MyKasihCare (MyKasehCare Amal Team) ditubuhkan oleh sekumpulan sukarelawan prihatin bagi memastikan tiada keluarga yang terpinggir ketika menghadapi kesempitan hidup. Kami bekerjasama dengan komuniti setempat, penderma, dan agensi kerajaan untuk menyampaikan bantuan secara telus dan pantas.",
+    "en": "MyKasihCare (MyKasehCare Amal Team) was founded by a group of dedicated volunteers to ensure no family is left behind during times of hardship. We collaborate with local communities, donors, and government agencies to deliver transparent and timely aid.",
+    "ta": "சிரமமான காலங்களில் எந்தக் குடும்பமும் கைவிடப்படாமல் இருக்க அர்ப்பணிப்புள்ள தன்னார்வலர்களால் MyKasihCare நிறுவப்பட்டது. வெளிப்படையான மற்றும் விரைவான உதவிகளை வழங்க உள்ளூர் சமூகங்கள், நன்கொடையாளர்கள் மற்றும் அரசு முகமைகளுடன் இணைந்து செயல்படுகிறோம்.",
+    "zh": "MyKasihCare（MyKasehCare 慈善团队）由一群热心志工创立，旨在确保没有家庭在困境中被遗忘。我们与当地社区、捐助者及政府机构合作，透明且迅速地把援助送到有需要的人手中。"
+  },
+  "mission": {
+    "ms": "Menyalurkan bantuan asas, perubatan dan pendidikan secara telus, bermaruah dan tepat pada masanya kepada golongan asnaf, B40, warga emas dan OKU.",
+    "en": "To deliver essential food, medical, and educational aid transparently, respectfully, and promptly to B40 families, senior citizens, and persons with disabilities.",
+    "ta": "B40 குடும்பங்கள், மூத்த குடிமக்கள் மற்றும் மாற்றுத்திறனாளிகளுக்கு உணவு, மருத்துவம் மற்றும் கல்வி உதவிகளை வெளிப்படையாகவும் மரியாதையுடனும் விரைவாகவும் வழங்குதல்.",
+    "zh": "以透明、有尊严且及时的方式，为 B40 群体、长者及残障人士提供基本生活、医疗与教育援助。"
+  },
+  "vision": {
+    "ms": "Melahirkan masyarakat Malaysia yang saling menyayangi, berdaya tahan dan bebas daripada kelaparan serta keuzuran tanpa pembelaan.",
+    "en": "To nurture a caring, resilient Malaysian society free from hunger and neglected hardship.",
+    "ta": "பசியும் புறக்கணிப்பும் இல்லாத அன்பான மற்றும் வலிமையான மலேசிய சமூகத்தை உருவாக்குதல்.",
+    "zh": "建立一个充满关爱、具韧性、无人挨饿且老有所依的马来西亚社会。"
+  },
+  "values": [
+    {
+      "ms": "Ketelusan & Amanah",
+      "en": "Transparency & Trust",
+      "ta": "வெளிப்படைத்தன்மை & நம்பிக்கை",
+      "zh": "透明与诚信"
+    },
+    {
+      "ms": "Mesra Warga Emas",
+      "en": "Elderly-Friendly Care",
+      "ta": "மூத்த குடிமக்களுக்கு உகந்த பராமரிப்பு",
+      "zh": "长者友善关怀"
+    },
+    {
+      "ms": "Tindakan Pantas",
+      "en": "Rapid Response",
+      "ta": "விரைவான நடவடிக்கை",
+      "zh": "迅速响应"
+    },
+    {
+      "ms": "Merentas Kaum & Agama",
+      "en": "Inclusive Across Communities",
+      "ta": "அனைத்து சமூகங்களுக்கும் சமமான உதவி",
+      "zh": "跨越族群与宗教"
+    }
+  ],
+  "stats": [
+    {
+      "value": "1,450+",
+      "label": {
+        "ms": "Keluarga Dibantu",
+        "en": "Families Assisted",
+        "ta": "உதவி பெற்ற குடும்பங்கள்",
+        "zh": "受惠家庭"
+      }
+    },
+    {
+      "value": "320+",
+      "label": {
+        "ms": "Sukarelawan Aktif",
+        "en": "Active Volunteers",
+        "ta": "செயலில் உள்ள தன்னார்வலர்கள்",
+        "zh": "活跃志工"
+      }
+    },
+    {
+      "value": "48",
+      "label": {
+        "ms": "Projek Komuniti",
+        "en": "Community Projects",
+        "ta": "சமூகத் திட்டங்கள்",
+        "zh": "社区项目"
+      }
+    },
+    {
+      "value": "100%",
+      "label": {
+        "ms": "Laporan Telus",
+        "en": "Transparent Reporting",
+        "ta": "வெளிப்படையான அறிக்கை",
+        "zh": "透明报告"
+      }
+    }
+  ],
+  "contact": {
+    "phoneDisplay": "+60 12-345 6789",
+    "whatsappNumber": "60123456789",
+    "email": "salam@mykasihcare.org",
+    "address": {
+      "ms": "Pusat Operasi Komuniti MyKasihCare, Selangor & Kuala Lumpur",
+      "en": "MyKasihCare Community Operations Centre, Selangor & Kuala Lumpur",
+      "ta": "MyKasihCare சமூக செயல்பாட்டு மையம், சிலாங்கூர் & கோலாலம்பூர்",
+      "zh": "MyKasihCare 社区行动中心（雪兰莪与吉隆坡）"
+    },
+    "operatingHours": {
+      "ms": "Isnin – Ahad: 9:00 pagi – 6:00 petang (Kes kecemasan 24 jam)",
+      "en": "Mon – Sun: 9:00 AM – 6:00 PM (24/7 Emergency cases)",
+      "ta": "திங்கள் – ஞாயிறு: காலை 9:00 – மாலை 6:00 (அவசர வழக்குகள் 24 மணி நேரம்)",
+      "zh": "周一至周日：上午 9:00 – 下午 6:00（紧急个案 24 小时）"
+    }
+  },
+  "donation": {
+    "bankName": "Maybank Islamic",
+    "accountName": "Pertubuhan Kebajikan MyKasehCare Amal",
+    "accountNumber": "5640 1234 5678",
+    "referenceHint": {
+      "ms": "Rujukan: DANA / NAMA KEMPEN",
+      "en": "Reference: FUND / CAMPAIGN NAME",
+      "ta": "குறிப்பு: நிதி / பிரச்சாரப் பெயர்",
+      "zh": "转账备注：FUND / 募捐项目名称"
+    }
+  },
+  "socialMedia": [
+    {
+      "platform": "Threads",
+      "handle": "@mykasihcare",
+      "url": "https://www.threads.com/@mykasihcare"
+    },
+    {
+      "platform": "Facebook",
+      "handle": "MyKasehCare Amal Team",
+      "url": "https://www.facebook.com/MyKasehCareAmalTeam"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "@mykasihcare",
+      "url": "https://www.instagram.com/mykasihcare/?hl=en"
+    }
+  ],
+  "volunteerInfo": {
+    "summary": {
+      "ms": "Sertai pasukan sukarelawan kami untuk membantu agihan makanan, lawatan warga emas, pengurusan logistik, atau sokongan digital.",
+      "en": "Join our volunteer team to help with food distribution, elderly home visits, logistics, or digital coordination.",
+      "ta": "உணவு விநியோகம், முதியோர் இல்ல வருகை, தளவாடங்கள் அல்லது டிஜிட்டல் ஒருங்கிணைப்பில் உதவ எங்கள் தன்னார்வலர் குழுவில் இணையுங்கள்.",
+      "zh": "欢迎加入我们的志工团队，协助食物派发、探访长者、物流协调或线上宣传。"
+    },
+    "roles": [
+      {
+        "id": "food-runner",
+        "title": { "ms": "Pengagih Bakul Makanan", "en": "Food Basket Runner", "ta": "உணவுப் பொதி விநியோகிப்பாளர்", "zh": "食物篮派发员" },
+        "desc": { "ms": "Menghantar pek makanan ke rumah keluarga B40 & warga emas.", "en": "Deliver food packs to B40 families & elderly homes.", "ta": "B40 குடும்பங்கள் மற்றும் முதியோர் இல்லங்களுக்கு உணவுப் பொதிகளை வழங்குதல்.", "zh": "将食物包送往 B40 家庭及独居长者家中。" }
+      },
+      {
+        "id": "elderly-care",
+        "title": { "ms": "Ziarah & Sokongan Warga Emas", "en": "Elderly Care & Visitation", "ta": "முதியோர் பராமரிப்பு & வருகை", "zh": "长者探访与关怀" },
+        "desc": { "ms": "Menemani warga emas ke klinik, membersihkan rumah dan sokongan emosi.", "en": "Accompany seniors to clinics, home cleaning, and companionship.", "ta": "முதியவர்களை மருத்துவமனைக்கு அழைத்துச் செல்லுதல் மற்றும் வீட்டைச் சுத்தம் செய்தல்.", "zh": "陪同长者复诊、协助居家清洁及陪伴关怀。" }
+      },
+      {
+        "id": "medical-admin",
+        "title": { "ms": "Saringan Kes & Dokumentasi", "en": "Case Verification & Admin", "ta": "வழக்கு சரிபார்ப்பு & நிர்வாகம்", "zh": "个案核实与行政" },
+        "desc": { "ms": "Membantu menyemak permohonan bantuan dan menyelaras agensi kerajaan.", "en": "Help verify aid applications and coordinate with government agencies.", "ta": "உதவி விண்ணப்பங்களைச் சரிபார்க்கவும் அரசு முகமைகளுடன் ஒருங்கிணைக்கவும் உதவுதல்.", "zh": "协助审核援助申请并与相关政府机构对接。" }
+      },
+      {
+        "id": "media-comms",
+        "title": { "ms": "Media Sosial & Kempen", "en": "Social Media & Campaigns", "ta": "சமூக ஊடகம் & பிரச்சாரம்", "zh": "社交媒体与募捐宣传" },
+        "desc": { "ms": "Mengemaskini kes harian di Threads, Facebook dan Instagram.", "en": "Update daily cases on Threads, Facebook, and Instagram.", "ta": "Threads, Facebook மற்றும் Instagram இல் தினசரி வழக்குகளைப் புதுப்பித்தல்.", "zh": "在 Threads、Facebook 和 Instagram 更新每日个案。" }
+      }
+    ]
+  }
+}

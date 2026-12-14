@@ -1,0 +1,77 @@
+[
+  {
+    "id": "case-20261214-01",
+    "date": "2026-12-14",
+    "platform": "Threads",
+    "platformUrl": "https://www.threads.com/@mykasihcare",
+    "location": "Klang, Selangor",
+    "tag": {
+      "ms": "Kes Harian",
+      "en": "Daily Case",
+      "ta": "தினசரி வழக்கு",
+      "zh": "每日个案"
+    },
+    "title": {
+      "ms": "Penghantaran Kerusi Roda & Bakul Makanan untuk Puan Aminah (74 tahun)",
+      "en": "Wheelchair & Food Basket Delivery for Mdm. Aminah (Age 74)",
+      "ta": "திருமதி அமினாவுக்கு (74 வயது) சக்கர நாற்காலி & உணவுப் பொதி வழங்கல்",
+      "zh": "为 74 岁阿米娜婆婆送上轮椅与食物篮"
+    },
+    "summary": {
+      "ms": "Pagi ini skuad kami menziarahi Puan Aminah yang tinggal bersama cucunya. Kerusi roda baharu serta bekalan dapur sebulan telah diserahkan dengan selamat.",
+      "en": "This morning our team visited Mdm. Aminah who lives with her grandchild. A new wheelchair and one month of groceries were safely handed over.",
+      "ta": "இன்று காலை எங்கள் குழு பேரக்குழந்தையுடன் வசிக்கும் திருமதி அமினாவைச் சந்தித்தது. புதிய சக்கர நாற்காலி மற்றும் ஒரு மாத மளிகைப் பொருட்கள் வழங்கப்பட்டன.",
+      "zh": "今早团队探访了与孙儿相依为命的阿米娜婆婆，顺利移交全新轮椅及一个月份的日常食材。"
+    }
+  },
+  {
+    "id": "case-20261213-02",
+    "date": "2026-12-13",
+    "platform": "Facebook",
+    "platformUrl": "https://www.facebook.com/MyKasehCareAmalTeam",
+    "location": "Puchong, Selangor",
+    "tag": {
+      "ms": "Perkembangan Program",
+      "en": "Program Update",
+      "ta": "திட்ட புதுப்பிப்பு",
+      "zh": "项目进展"
+    },
+    "title": {
+      "ms": "Agihan 60 Pek Kelengkapan Sekolah Awal di PPR Puchong",
+      "en": "Early Distribution of 60 School Supply Packs at PPR Puchong",
+      "ta": "PPR பூச்சோங்கில் 60 பள்ளி உபகரணப் பொதிகள் விநியோகம்",
+      "zh": "PPR 蒲种人民组屋派发 60 份开学用品礼包"
+    },
+    "summary": {
+      "ms": "Terima kasih kepada para penyumbang dan sukarelawan yang membantu mengemas dan mengagihkan 60 set beg sekolah serta alat tulis semalam.",
+      "en": "Thank you to all donors and volunteers who packed and distributed 60 sets of school bags and stationery yesterday.",
+      "ta": "நேற்று 60 பள்ளிப் பைகள் மற்றும் எழுதுபொருட்களைத் தயார் செய்து விநியோகித்த நன்கொடையாளர்கள் மற்றும் தன்னார்வலர்களுக்கு நன்றி.",
+      "zh": "感谢所有捐助人与志工昨天的协助，顺利完成 60 套书包与文具的打包与派发。"
+    }
+  },
+  {
+    "id": "case-20261211-03",
+    "date": "2026-12-11",
+    "platform": "Instagram",
+    "platformUrl": "https://www.instagram.com/mykasihcare/?hl=en",
+    "location": "Cheras, Kuala Lumpur",
+    "tag": {
+      "ms": "Lawatan Perubatan",
+      "en": "Medical Visit",
+      "ta": "மருத்துவ வருகை",
+      "zh": "医疗跟进"
+    },
+    "title": {
+      "ms": "Bantuan Lampin Dewasa & Pengangkutan Klinik Encik Muthu",
+      "en": "Adult Diapers & Clinic Transport Support for Mr. Muthu",
+      "ta": "திரு. முத்துவுக்கு பெரியவர் டயப்பர்கள் & மருத்துவமனை போக்குவரத்து உதவி",
+      "zh": "协助穆图先生提供成人纸尿片及复诊交通"
+    },
+    "summary": {
+      "ms": "Sukarelawan membantu membawa Encik Muthu ke Hospital Ampang untuk rawatan susulan serta membekalkan keperluan penjagaan harian.",
+      "en": "Volunteers assisted Mr. Muthu with transport to Ampang Hospital for his follow-up appointment and supplied daily care essentials.",
+      "ta": "திரு. முத்துவை அம்பாங் மருத்துவமனைக்கு அழைத்துச் செல்ல தன்னார்வலர்கள் உதவினர் மற்றும் தினசரி பராமரிப்புப் பொருட்களை வழங்கினர்.",
+      "zh": "志工协助接送穆图先生前往安邦医院复诊，并补充其日常护理所需物资。"
+    }
+  }
+]

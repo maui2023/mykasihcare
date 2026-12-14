@@ -1,0 +1,122 @@
+[
+  {
+    "id": "jkm",
+    "shortName": "JKM",
+    "name": {
+      "ms": "Jabatan Kebajikan Masyarakat (JKM)",
+      "en": "Department of Social Welfare (JKM)",
+      "ta": "சமூக நலத்துறை (JKM)",
+      "zh": "社会福利局 (JKM)"
+    },
+    "description": {
+      "ms": "Menyediakan bantuan kewangan bulanan untuk warga emas (BWE), kanak-kanak (BKK), OKU tidak berupaya bekerja, serta penjagaan pesakit terlantar.",
+      "en": "Provides monthly financial aid for senior citizens (BWE), children (BKK), persons with disabilities (OKU), and bedridden patient care.",
+      "ta": "முதியவர்கள், குழந்தைகள், மாற்றுத்திறனாளிகள் மற்றும் படுக்கையில் உள்ள நோயாளிகளுக்கு மாதாந்திர நிதியுதவி வழங்குகிறது.",
+      "zh": "为乐龄人士（BWE）、儿童（BKK）、无工作能力残障人士（OKU）及卧床病患看护提供每月经济援助。"
+    },
+    "eligibility": {
+      "ms": "Warganegara Malaysia dengan pendapatan isi rumah di bawah Pendapatan Garis Kemiskinan (PGK).",
+      "en": "Malaysian citizens with household income below the Poverty Line Income (PGK).",
+      "ta": "வறுமைக் கோட்டிற்குக் கீழ் வருமானம் கொண்ட மலேசியக் குடிமக்கள்.",
+      "zh": "家庭收入低于国家贫穷线（PGK）的马来西亚公民。"
+    },
+    "hotline": "15999 (Talian Kasih)",
+    "url": "https://ebantuanjkm.jkm.gov.my/"
+  },
+  {
+    "id": "ekasih",
+    "shortName": "eKasih / ICU JPM",
+    "name": {
+      "ms": "Pangkalan Data Kemiskinan Nasional (eKasih)",
+      "en": "National Poverty Data Bank (eKasih)",
+      "ta": "தேசிய வறுமைத் தரவுத்தளம் (eKasih)",
+      "zh": "国家赤贫资料库 (eKasih)"
+    },
+    "description": {
+      "ms": "Sistem pendaftaran berpusat untuk menyalurkan bantuan kerajaan seperti Sumbangan Asas Rahmah (SARA), bantuan perumahan dan program basmi kemiskinan.",
+      "en": "Centralized registry for government aid programs including Sumbangan Asas Rahmah (SARA), housing aid, and poverty eradication support.",
+      "ta": "SARA போன்ற அரசு உதவித் திட்டங்கள், வீட்டு வசதி மற்றும் வறுமை ஒழிப்பு உதவிகளைப் பெறுவதற்கான மையப் பதிவு முறை.",
+      "zh": "政府中央援助登记系统，涵盖爱心基本援助金（SARA）、房屋修缮及脱贫计划。"
+    },
+    "eligibility": {
+      "ms": "Isi rumah berstatus miskin atau miskin tegar yang disahkan oleh Pejabat Daerah / ICU JPM.",
+      "en": "Poor or hardcore poor households verified by the District Office / ICU JPM.",
+      "ta": "மாவட்ட அலுவலகம் / ICU JPM ஆல் சரிபார்க்கப்பட்ட ஏழை மற்றும் தீவிர ஏழை குடும்பங்கள்.",
+      "zh": "经县署或首相署执行协调单位（ICU JPM）核实的贫穷或赤贫家庭。"
+    },
+    "hotline": "03-8000 8000",
+    "url": "https://ekasih.icu.gov.my/"
+  },
+  {
+    "id": "zakat",
+    "shortName": "Zakat / Baitulmal",
+    "name": {
+      "ms": "Pusat Zakat & Baitulmal Negeri (cth: MAIWP / LZS)",
+      "en": "State Zakat & Baitulmal Centres (e.g., MAIWP / LZS)",
+      "ta": "மாநில ஜகாத் & பைத்துல்மால் மையங்கள்",
+      "zh": "各州天课局与宗教援助中心（如 MAIWP / LZS）"
+    },
+    "description": {
+      "ms": "Bantuan kewangan bulanan, sewa rumah, rawatan perubatan, dialisis dan pendidikan kepada golongan asnaf fakir dan miskin beragama Islam.",
+      "en": "Monthly financial aid, house rent, medical/dialysis treatment, and education support for eligible Muslim asnaf fakir and miskin.",
+      "ta": "தகுதியான முஸ்லிம் குடும்பங்களுக்கு மாதாந்திர நிதியுதவி, வீட்டு வாடகை, மருத்துவம் மற்றும் கல்வி உதவி.",
+      "zh": "为符合资格的穆斯林贫寒群体提供每月生活费、房租、洗肾医疗及教育补助。"
+    },
+    "eligibility": {
+      "ms": "Beragama Islam, bermastautin di negeri berkaitan dan memenuhi syarat had kifayah.",
+      "en": "Muslim residents in the respective state meeting the had kifayah household threshold.",
+      "ta": "தொடர்புடைய மாநிலத்தில் வசிக்கும் முஸ்லிம்கள்.",
+      "zh": "居住在相关州属且符合生活费评估标准的穆斯林居民。"
+    },
+    "hotline": "1-300-88-4343 (LZS) / 03-4047 9444 (MAIWP)",
+    "url": "https://www.zakatselangor.com.my/"
+  },
+  {
+    "id": "mysalam",
+    "shortName": "mySalam / PeKa B40",
+    "name": {
+      "ms": "Skim Perlindungan Kesihatan mySalam & PeKa B40",
+      "en": "mySalam & PeKa B40 Health Protection Schemes",
+      "ta": "mySalam & PeKa B40 சுகாதாரப் பாதுகாப்புத் திட்டங்கள்",
+      "zh": "mySalam 与 PeKa B40 医药保障计划"
+    },
+    "description": {
+      "ms": "Tuntutan penyakit kritikal, elaun kemasukan hospital kerajaan, saringan kesihatan percuma serta bantuan alat perubatan (stent, kerusi roda, alat pendengaran).",
+      "en": "Critical illness claims, government hospitalisation allowance, free health screening, and medical device aid (stents, wheelchairs, hearing aids).",
+      "ta": "தீவிர நோய் இழப்பீடு, அரசு மருத்துவமனை அனுமதிப் படி, இலவச சுகாதாரப் பரிசோதனை மற்றும் மருத்துவ உபகரண உதவி.",
+      "zh": "提供重大疾病赔付、政府医院住院津贴、免费健康检查及医疗器材（支架、轮椅、助听器）补助。"
+    },
+    "eligibility": {
+      "ms": "Penerima Bantuan Tunai Rahmah (STR) berumur 18–65 tahun (mySalam) atau 40 tahun ke atas (PeKa B40).",
+      "en": "STR recipients aged 18–65 (mySalam) or aged 40 and above (PeKa B40).",
+      "ta": "18–65 வயதுடைய STR பயனாளிகள் (mySalam) அல்லது 40 வயதுக்கு மேற்பட்டவர்கள் (PeKa B40).",
+      "zh": "18–65 岁 STR 援助金受惠者（mySalam）或 40 岁及以上 B40 群体（PeKa B40）。"
+    },
+    "hotline": "1-300-88-8938 (mySalam)",
+    "url": "https://www.mysalam.com.my/"
+  },
+  {
+    "id": "perkeso",
+    "shortName": "PERKESO / SOCSO",
+    "name": {
+      "ms": "Pertubuhan Keselamatan Sosial (PERKESO)",
+      "en": "Social Security Organisation (PERKESO / SOCSO)",
+      "ta": "சமூகப் பாதுகாப்பு அமைப்பு (PERKESO / SOCSO)",
+      "zh": "社会保险机构 (PERKESO / SOCSO)"
+    },
+    "description": {
+      "ms": "Faedah hilang upaya, pencen ilat, pencen penakat untuk waris, bantuan pemulihan fizikal serta elaun mencari kerja (SIP) bagi pekerja yang hilang kerja.",
+      "en": "Disability benefits, invalidity pension, survivor's pension, rehabilitation aid, and job-search allowance (EIS) for retrenched workers.",
+      "ta": "ஊனமுற்றோர் நலன்கள், ஓய்வூதியம், மறுவாழ்வு உதவி மற்றும் வேலை இழந்தவர்களுக்கான உதவித்தொகை.",
+      "zh": "为受保员工及家属提供工伤赔偿、残障养老金、遗属抚恤金、康复辅助及失业求职津贴（EIS）。"
+    },
+    "eligibility": {
+      "ms": "Pekerja berdaftar PERKESO / Skim Keselamatan Sosial Pekerjaan Sendiri (SKSPS) dan waris yang layak.",
+      "en": "Registered PERKESO / Self-Employment (SKSPS) contributors and eligible dependents.",
+      "ta": "பதிவுசெய்யப்பட்ட PERKESO / சுயதொழில் (SKSPS) பங்களிப்பாளர்கள் மற்றும் தகுதியான குடும்பத்தினர்.",
+      "zh": "已登记的 PERKESO 或自雇人士社险（SKSPS）缴交者及合格家属。"
+    },
+    "hotline": "1-300-22-8000",
+    "url": "https://www.perkeso.gov.my/"
+  }
+]

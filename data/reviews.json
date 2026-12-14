@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rev-1",
+    "name": "Puan Salmah binti Ahmad",
+    "role": {
+      "ms": "Penerima Bantuan, Klang",
+      "en": "Aid Recipient, Klang",
+      "ta": "உதவி பெற்றவர், கிள்ளான்",
+      "zh": "受惠者，巴生"
+    },
+    "rating": 5,
+    "date": "2026-12-08",
+    "comment": {
+      "ms": "Pasukan MyKasihCare sangat beradab dan cepat bertindak. Mereka bukan sahaja menghantar barang dapur, malah membantu saya mengisi borang JKM untuk ibu saya yang uzur.",
+      "en": "The MyKasihCare team is very respectful and quick to act. Not only did they deliver groceries, they also helped me fill out the JKM form for my frail mother.",
+      "ta": "MyKasihCare குழு மிகவும் மரியாதையானவர்கள் மற்றும் விரைவாகச் செயல்படுபவர்கள். மளிகைப் பொருட்களுடன் என் தாயாருக்கான JKM படிவத்தையும் நிரப்ப உதவினார்கள்.",
+      "zh": "MyKasihCare 团队非常有礼貌且行动迅速，不仅送来日常食品，还耐心帮我为体弱的母亲填写福利局（JKM）申请表。"
+    }
+  },
+  {
+    "id": "rev-2",
+    "name": "Mr. Tan Wei Ming",
+    "role": {
+      "ms": "Penyumbang & Sukarelawan, Petaling Jaya",
+      "en": "Donor & Volunteer, Petaling Jaya",
+      "ta": "நன்கொடையாளர் & தன்னார்வலர், பெட்டாலிங் ஜெயா",
+      "zh": "捐助者兼志工，八打灵再也"
+    },
+    "rating": 5,
+    "date": "2026-12-02",
+    "comment": {
+      "ms": "Laporan kes harian yang dikongsi sangat telus. Kita dapat lihat sendiri ke mana setiap ringgit sumbangan disalurkan.",
+      "en": "The daily case updates shared are very transparent. We can clearly see where every ringgit of our contribution goes.",
+      "ta": "தினசரி வழக்கு அறிக்கைகள் மிகவும் வெளிப்படையானவை. எங்கள் நன்கொடையின் ஒவ்வொரு ரிங்கிட்டும் எங்கு செல்கிறது என்பதைத் தெளிவாகப் பார்க்க முடிகிறது.",
+      "zh": "每日分享的个案报告非常透明，让我们清楚看到每一分善款都切实送到有需要的人手中。"
+    }
+  },
+  {
+    "id": "rev-3",
+    "name": "Kalaivani Sundaram",
+    "role": {
+      "ms": "Waris Penerima, Kajang",
+      "en": "Family Member of Recipient, Kajang",
+      "ta": "பயனாளியின் குடும்பத்தினர், காஜாங்",
+      "zh": "受惠者家属，加影"
+    },
+    "rating": 5,
+    "date": "2026-11-26",
+    "comment": {
+      "ms": "Terima kasih atas bantuan kerusi roda untuk ayah saya. Proses permohonan sangat mudah dan mesra warga emas.",
+      "en": "Thank you for the wheelchair assistance for my father. The application process was very simple and elderly-friendly.",
+      "ta": "என் தந்தைக்கு சக்கர நாற்காலி வழங்கியதற்கு நன்றி. விண்ணப்ப செயல்முறை மிகவும் எளிதாகவும் முதியவர்களுக்கு உகந்ததாகவும் இருந்தது.",
+      "zh": "非常感谢你们为我父亲提供的轮椅援助，整个申请过程简单顺畅，对长者十分友善。"
+    }
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "prog-bakul-bulanan",
+    "status": "active",
+    "date": "2026-12",
+    "location": "Lembah Klang & Selangor",
+    "beneficiaries": "420 keluarga / families",
+    "title": {
+      "ms": "Projek Bakul Kasih Bulanan",
+      "en": "Monthly Kasih Food Basket Project",
+      "ta": "மாதாந்திர அன்பு உணவுப் பொதி திட்டம்",
+      "zh": "每月关爱食物篮计划"
+    },
+    "summary": {
+      "ms": "Agihan barangan dapur asas setiap hujung bulan kepada 420 keluarga B40, ibu tunggal dan warga emas sekitar Klang, Shah Alam, Petaling Jaya dan Gombak.",
+      "en": "Monthly distribution of essential groceries to 420 B40 families, single mothers, and seniors across Klang, Shah Alam, Petaling Jaya, and Gombak.",
+      "ta": "கிள்ளான், ஷா ஆலம், பெட்டாலிங் ஜெயா மற்றும் கோம்பாக் பகுதிகளில் உள்ள 420 குடும்பங்களுக்கு மாதாந்திர மளிகைப் பொருட்கள் விநியோகம்.",
+      "zh": "每月底向巴生、莎阿南、八打灵再也及鹅唛地区的 420 户 B40 家庭、单亲妈妈及长者派发基本厨房物资。"
+    }
+  },
+  {
+    "id": "prog-kembali-sekolah",
+    "status": "active",
+    "date": "2026-12",
+    "location": "Selangor, Perak & Pahang",
+    "beneficiaries": "250 pelajar / students",
+    "title": {
+      "ms": "Kempen Kembali Ke Sekolah 2027",
+      "en": "Back to School Campaign 2027",
+      "ta": "பள்ளிக்குத் திரும்புதல் பிரச்சாரம் 2027",
+      "zh": "2027 重返校园开学援助计划"
+    },
+    "summary": {
+      "ms": "Menyediakan set lengkap baju sekolah, kasut, beg galas dan baucar buku kepada 250 pelajar kurang berkemampuan menjelang sesi persekolahan baharu.",
+      "en": "Providing complete school uniforms, shoes, backpacks, and book vouchers for 250 underprivileged students ahead of the new school term.",
+      "ta": "புதிய பள்ளிப் பருவத்திற்கு முன்னதாக 250 மாணவர்களுக்கு பள்ளி சீருடைகள், காலணிகள், பைகள் மற்றும் புத்தக வவுச்சர்கள் வழங்குதல்.",
+      "zh": "在新学年开始前，为 250 名清寒学生提供全套校服、校鞋、书包及购书礼券。"
+    }
+  },
+  {
+    "id": "prog-ziarah-warga-emas",
+    "status": "active",
+    "date": "2026-11",
+    "location": "Kuala Lumpur & Kajang",
+    "beneficiaries": "85 warga emas / seniors",
+    "title": {
+      "ms": "Skuad Ziarah & Baik Pulih Rumah Warga Emas",
+      "en": "Elderly Visitation & Home Care Squad",
+      "ta": "முதியோர் இல்ல வருகை & வீடு பராமரிப்பு குழு",
+      "zh": "独居长者探访与居家修缮小队"
+    },
+    "summary": {
+      "ms": "Sukarelawan mengunjungi rumah warga emas uzur setiap minggu untuk membersihkan kediaman, membaiki lampu/paip rosak serta membekalkan makanan bermasak.",
+      "en": "Volunteers visit frail seniors weekly to clean homes, fix basic electrical/plumbing issues, and deliver warm meals.",
+      "ta": "தன்னார்வலர்கள் வாரந்தோறும் முதியவர்களின் வீடுகளுக்குச் சென்று சுத்தம் செய்தல், சிறிய பழுதுபார்ப்புகள் மற்றும் சூடான உணவு வழங்குதல்.",
+      "zh": "志工每周定期探访体弱独居长者，协助打扫居家、维修基本水电设施并送上热食。"
+    }
+  },
+  {
+    "id": "prog-banjir-pantai-timur",
+    "status": "completed",
+    "date": "2026-10",
+    "location": "Kelantan & Terengganu",
+    "beneficiaries": "600 mangsa / victims",
+    "title": {
+      "ms": "Misi Bantuan Banjir Pantai Timur",
+      "en": "East Coast Flood Relief Mission",
+      "ta": "கிழக்குக் கடற்கரை வெள்ள நிவாரணப் பணி",
+      "zh": "东海岸水灾紧急救援行动"
+    },
+    "summary": {
+      "ms": "Penghantaran 2 lori bekalan air bersih, tilam lipat, selimut, lampin bayi dan pek makanan sedia dimakan ke pusat pemindahan sementara.",
+      "en": "Dispatched 2 lorries of clean drinking water, folding mattresses, blankets, baby diapers, and ready-to-eat meals to relief centres.",
+      "ta": "நிவாரண மையங்களுக்கு சுத்தமான குடிநீர், மடிப்பு மெத்தைகள், போர்வைகள், குழந்தை டயப்பர்கள் மற்றும் உணவுப் பொதிகள் 2 லாரிகளில் அனுப்பப்பட்டன.",
+      "zh": "派出两辆罗里运送干净饮用水、折叠床垫、棉被、婴儿尿片及即食餐前往临时疏散中心。"
+    }
+  }
+]

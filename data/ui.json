@@ -1,0 +1,215 @@
+{
+  "languages": [
+    { "code": "ms", "label": "BM", "name": "Bahasa Melayu" },
+    { "code": "en", "label": "EN", "name": "English" },
+    { "code": "ta", "label": "தமிழ்", "name": "தமிழ் (Tamil)" },
+    { "code": "zh", "label": "中文", "name": "中文 (Chinese)" }
+  ],
+  "accessibility": {
+    "textSizeLabel": {
+      "ms": "Saiz Teks:",
+      "en": "Text Size:",
+      "ta": "எழுத்து அளவு:",
+      "zh": "字体大小："
+    },
+    "skipToContent": {
+      "ms": "Langkau ke kandungan utama",
+      "en": "Skip to main content",
+      "ta": "முதன்மை உள்ளடக்கத்திற்குச் செல்லவும்",
+      "zh": "跳至主要内容"
+    }
+  },
+  "nav": {
+    "home": { "ms": "Utama", "en": "Home", "ta": "முகப்பு", "zh": "首页" },
+    "groupInfo": { "ms": "Info & Bantuan", "en": "Info & Aid", "ta": "தகவல் & உதவி", "zh": "资讯与援助" },
+    "groupPrograms": { "ms": "Program & Dana", "en": "Programs & Funds", "ta": "திட்டங்கள் & நிதி", "zh": "项目与募捐" },
+    "groupForms": { "ms": "Borang & Aduan", "en": "Forms & Feedback", "ta": "படிவங்கள் & புகார்", "zh": "表格与反馈" },
+    "languageLabel": { "ms": "Bahasa", "en": "Language", "ta": "மொழி", "zh": "语言" },
+    "about": { "ms": "Tentang Kami", "en": "About Us", "ta": "எங்களைப் பற்றி", "zh": "关于我们" },
+    "assistance": { "ms": "Jenis Bantuan", "en": "Assistance", "ta": "உதவி வகைகள்", "zh": "援助类型" },
+    "programs": { "ms": "Program", "en": "Programs", "ta": "திட்டங்கள்", "zh": "项目与计划" },
+    "crowdfunding": { "ms": "Kempen Dana", "en": "Crowdfunding", "ta": "நிதி திரட்டல்", "zh": "众筹募捐" },
+    "cases": { "ms": "Kes Harian", "en": "Daily Cases", "ta": "தினசரி வழக்குகள்", "zh": "每日个案" },
+    "volunteer": { "ms": "Sukarelawan", "en": "Volunteer", "ta": "தன்னார்வலர்", "zh": "志工招募" },
+    "apply": { "ms": "Mohon Bantuan", "en": "Apply Aid", "ta": "உதவி விண்ணப்பம்", "zh": "申请援助" },
+    "agencies": { "ms": "Agensi Kerajaan", "en": "Gov Agencies", "ta": "அரசு முகமைகள்", "zh": "政府机构" },
+    "feedback": { "ms": "Aduan & Ulasan", "en": "Feedback", "ta": "புகார் & கருத்து", "zh": "投诉与评价" }
+  },
+  "hero": {
+    "ctaDonate": {
+      "ms": "Sumbang Sekarang",
+      "en": "Donate Now",
+      "ta": "இப்போது நன்கொடை அளிக்கவும்",
+      "zh": "立即捐款"
+    },
+    "ctaApply": {
+      "ms": "Mohon Bantuan",
+      "en": "Apply for Aid",
+      "ta": "உதவிக்கு விண்ணப்பிக்கவும்",
+      "zh": "申请援助"
+    },
+    "ctaVolunteer": {
+      "ms": "Daftar Sukarelawan",
+      "en": "Join as Volunteer",
+      "ta": "தன்னார்வலராக இணையுங்கள்",
+      "zh": "报名成为志工"
+    },
+    "quickAccessTitle": {
+      "ms": "Akses Pantas Perkhidmatan",
+      "en": "Quick Service Access",
+      "ta": "விரைவு சேவை அணுகல்",
+      "zh": "快捷服务入口"
+    },
+    "featuredCampaignTitle": {
+      "ms": "Kempen Dana Terkini",
+      "en": "Featured Crowdfunding",
+      "ta": "முதன்மை நிதி திரட்டல்",
+      "zh": "重点募捐项目"
+    },
+    "viewAll": {
+      "ms": "Lihat Semua",
+      "en": "View All",
+      "ta": "அனைத்தையும் பார்க்கவும்",
+      "zh": "查看全部"
+    }
+  },
+  "sections": {
+    "about": {
+      "eyebrow": { "ms": "1. Maklumat Pertubuhan", "en": "1. Organization Information", "ta": "1. அமைப்பு தகவல்", "zh": "1. 组织简介" },
+      "title": { "ms": "Mengenai MyKasihCare", "en": "About MyKasihCare", "ta": "மைகாசிகேர் பற்றி", "zh": "关于 MyKasihCare" },
+      "missionLabel": { "ms": "Misi Kami", "en": "Our Mission", "ta": "எங்கள் நோக்கம்", "zh": "我们的使命" },
+      "visionLabel": { "ms": "Visi Kami", "en": "Our Vision", "ta": "எங்கள் தொலைநோக்கு", "zh": "我们的愿景" },
+      "valuesLabel": { "ms": "Nilai Teras", "en": "Core Values", "ta": "அடிப்படை மதிப்புகள்", "zh": "核心价值" }
+    },
+    "assistance": {
+      "eyebrow": { "ms": "2. Jenis Bantuan", "en": "2. Types of Assistance", "ta": "2. உதவி வகைகள்", "zh": "2. 援助类型" },
+      "title": { "ms": "Bantuan Yang Kami Sediakan", "en": "Assistance We Provide", "ta": "நாங்கள் வழங்கும் உதவிகள்", "zh": "我们提供的援助" },
+      "subtitle": {
+        "ms": "Pilih kategori bantuan di bawah untuk melihat kelayakan atau terus membuat permohonan.",
+        "en": "Select an assistance category below to view eligibility or apply directly.",
+        "ta": "தகுதியைப் பார்க்க அல்லது நேரடியாக விண்ணப்பிக்க கீழே உள்ள உதவி வகையைத் தேர்ந்தெடுக்கவும்.",
+        "zh": "选择下方的援助类别以了解资格或直接提交申请。"
+      },
+      "applyBtn": { "ms": "Mohon Bantuan Ini", "en": "Apply for This Aid", "ta": "இந்த உதவிக்கு விண்ணப்பிக்கவும்", "zh": "申请此项援助" }
+    },
+    "programs": {
+      "eyebrow": { "ms": "3. Program & Projek", "en": "3. Programs & Projects", "ta": "3. திட்டங்கள் & செயல்பாடுகள்", "zh": "3. 已实施项目与计划" },
+      "title": { "ms": "Program & Projek Dilaksanakan", "en": "Programs & Projects Implemented", "ta": "செயல்படுத்தப்பட்ட திட்டங்கள்", "zh": "已落实的社区项目" },
+      "filterAll": { "ms": "Semua", "en": "All", "ta": "அனைத்தும்", "zh": "全部" },
+      "filterActive": { "ms": "Sedang Berjalan", "en": "Ongoing", "ta": "நடைபெறுகிறது", "zh": "进行中" },
+      "filterCompleted": { "ms": "Selesai", "en": "Completed", "ta": "நிறைவடைந்தது", "zh": "已完成" },
+      "beneficiariesLabel": { "ms": "Penerima Manfaat", "en": "Beneficiaries", "ta": "பயனாளிகள்", "zh": "受惠人数" }
+    },
+    "crowdfunding": {
+      "eyebrow": { "ms": "4. Kempen Dana", "en": "4. Crowdfunding Campaigns", "ta": "4. நிதி திரட்டல் பிரச்சாரம்", "zh": "4. 众筹募捐与进展" },
+      "title": { "ms": "Kempen Dana & Perkembangan Terkini", "en": "Crowdfunding & Latest Updates", "ta": "நிதி திரட்டல் & சமீபத்திய தகவல்கள்", "zh": "募捐活动与最新进展" },
+      "raised": { "ms": "Terkumpul", "en": "Raised", "ta": "திரட்டப்பட்டது", "zh": "已筹得" },
+      "target": { "ms": "Sasaran", "en": "Target", "ta": "இலக்கு", "zh": "目标" },
+      "donors": { "ms": "Penyumbang", "en": "Donors", "ta": "நன்கொடையாளர்கள்", "zh": "捐款人数" },
+      "updatesTitle": { "ms": "Perkembangan Kempen", "en": "Campaign Updates", "ta": "பிரச்சார புதுப்பிப்புகள்", "zh": "活动更新" },
+      "donateBtn": { "ms": "Sumbang Ke Kempen Ini", "en": "Donate to This Campaign", "ta": "இந்தப் பிரச்சாரத்திற்கு நன்கொடை அளிக்கவும்", "zh": "捐助此项目" }
+    },
+    "cases": {
+      "eyebrow": { "ms": "5. Kes Harian & Media Sosial", "en": "5. Daily Cases & Social Media", "ta": "5. தினசரி வழக்குகள் & சமூக ஊடகம்", "zh": "5. 每日个案与社交媒体" },
+      "title": { "ms": "Perkembangan Program & Kes Harian", "en": "Program Updates & Daily Cases", "ta": "திட்ட புதுப்பிப்புகள் & தினசரி வழக்குகள்", "zh": "项目动态与每日个案" },
+      "subtitle": {
+        "ms": "Ikuti laporan kes harian dan aktiviti lapangan kami yang turut dikongsi di Threads, Facebook dan Instagram.",
+        "en": "Follow our daily case reports and field activities shared across Threads, Facebook, and Instagram.",
+        "ta": "Threads, Facebook மற்றும் Instagram இல் பகிரப்படும் எங்கள் தினசரி வழக்கு அறிக்கைகள் மற்றும் கள நடவடிக்கைகளைப் பின்தொடரவும்.",
+        "zh": "关注我们在 Threads、Facebook 和 Instagram 上同步分享的每日个案与前线行动。"
+      },
+      "viewPost": { "ms": "Lihat di Media Sosial", "en": "View on Social Media", "ta": "சமூக ஊடகத்தில் பார்க்கவும்", "zh": "在社交媒体查看" }
+    },
+    "volunteer": {
+      "eyebrow": { "ms": "6. Sukarelawan", "en": "6. Volunteers", "ta": "6. தன்னார்வலர்கள்", "zh": "6. 志工招募" },
+      "title": { "ms": "Maklumat & Borang Pendaftaran Sukarelawan", "en": "Volunteer Info & Registration Form", "ta": "தன்னார்வலர் தகவல் & பதிவுப் படிவம்", "zh": "志工资讯与报名表" },
+      "rolesTitle": { "ms": "Peranan Sukarelawan", "en": "Volunteer Roles", "ta": "தன்னார்வலர் பொறுப்புகள்", "zh": "志工岗位" }
+    },
+    "apply": {
+      "eyebrow": { "ms": "7. Permohonan Bantuan", "en": "7. Assistance Application", "ta": "7. உதவி விண்ணப்பம்", "zh": "7. 援助申请" },
+      "title": { "ms": "Borang Permohonan Pelbagai Jenis Bantuan", "en": "Application Form for Various Assistance Types", "ta": "பல்வேறு உதவி வகைகளுக்கான விண்ணப்பப் படிவம்", "zh": "各类援助申请表" },
+      "subtitle": {
+        "ms": "Isikan maklumat dengan jujur dan lengkap. Pasukan kami akan menghubungi anda untuk pengesahan.",
+        "en": "Please fill in accurate and complete details. Our team will contact you for verification.",
+        "ta": "துல்லியமான மற்றும் முழுமையான விவரங்களை நிரப்பவும். சரிபார்ப்புக்காக எங்கள் குழு உங்களைத் தொடர்பு கொள்ளும்.",
+        "zh": "请如实完整填写以下资料，我们的团队将与您联系核实。"
+      }
+    },
+    "agencies": {
+      "eyebrow": { "ms": "8. Direktori Agensi Kerajaan", "en": "8. Government Assistance Agencies", "ta": "8. அரசு உதவி முகமைகள்", "zh": "8. 政府援助机构资讯" },
+      "title": { "ms": "Maklumat Agensi Bantuan Kerajaan", "en": "Government Assistance Agency Directory", "ta": "அரசு உதவி முகமைகளின் விவரங்கள்", "zh": "政府援助机构指南" },
+      "subtitle": {
+        "ms": "Selain bantuan NGO, anda juga layak memohon bantuan rasmi daripada agensi kerajaan berikut.",
+        "en": "In addition to NGO support, you may also apply for official aid from these government agencies.",
+        "ta": "தன்னார்வ தொண்டு நிறுவன உதவியுடன், பின்வரும் அரசு முகமைகளிடமிருந்தும் அதிகாரப்பூர்வ உதவிக்கு நீங்கள் விண்ணப்பிக்கலாம்.",
+        "zh": "除了非政府组织援助外，您也可向以下政府机构申请官方援助。"
+      },
+      "visitSite": { "ms": "Laman Web Rasmi", "en": "Official Website", "ta": "அதிகாரப்பூர்வ இணையதளம்", "zh": "官方网站" },
+      "eligibilityLabel": { "ms": "Kelayakan Utama:", "en": "Key Eligibility:", "ta": "முக்கிய தகுதி:", "zh": "主要资格：" },
+      "hotlineLabel": { "ms": "Talian Bantuan:", "en": "Hotline:", "ta": "உதவி எண்:", "zh": "咨询热线：" }
+    },
+    "feedback": {
+      "eyebrow": { "ms": "9. Aduan & Ulasan", "en": "9. Complaints & Reviews", "ta": "9. புகார்கள் & கருத்துகள்", "zh": "9. 投诉与评价" },
+      "title": { "ms": "Ulasan Komuniti & Borang Aduan", "en": "Community Reviews & Complaint Form", "ta": "சமூகக் கருத்துகள் & புகார் படிவம்", "zh": "社区评价与投诉表" },
+      "reviewsTitle": { "ms": "Apa Kata Komuniti", "en": "What the Community Says", "ta": "சமூகம் என்ன சொல்கிறது", "zh": "社区心声" },
+      "formTitle": { "ms": "Hantar Aduan atau Ulasan", "en": "Submit a Complaint or Review", "ta": "புகார் அல்லது கருத்தைச் சமர்ப்பிக்கவும்", "zh": "提交投诉或评价" }
+    }
+  },
+  "forms": {
+    "fullName": { "ms": "Nama Penuh", "en": "Full Name", "ta": "முழுப் பெயர்", "zh": "全名" },
+    "icNumber": { "ms": "No. Kad Pengenalan (Pilihan)", "en": "IC Number (Optional)", "ta": "அடையாள அட்டை எண் (விருப்பம்)", "zh": "身份证号码（选填）" },
+    "phone": { "ms": "No. Telefon / WhatsApp", "en": "Phone / WhatsApp Number", "ta": "தொலைபேசி / வாட்ஸ்அப் எண்", "zh": "电话 / WhatsApp 号码" },
+    "email": { "ms": "Alamat E-mel (Pilihan)", "en": "Email Address (Optional)", "ta": "மின்னஞ்சல் முகவரி (விருப்பம்)", "zh": "电邮地址（选填）" },
+    "location": { "ms": "Daerah & Negeri", "en": "District & State", "ta": "மாவட்டம் & மாநிலம்", "zh": "县区与州属" },
+    "volunteerRole": { "ms": "Bidang Pilihan", "en": "Preferred Role", "ta": "விருப்பமான பொறுப்பு", "zh": "意向岗位" },
+    "availability": { "ms": "Ketersediaan Masa", "en": "Availability", "ta": "நேர ஒதுக்கீடு", "zh": "可参与时间" },
+    "assistanceType": { "ms": "Jenis Bantuan Dipohon", "en": "Type of Assistance Needed", "ta": "தேவைப்படும் உதவி வகை", "zh": "申请援助类型" },
+    "householdSize": { "ms": "Bilangan Tanggungan / Isi Rumah", "en": "Household Size / Dependents", "ta": "குடும்ப உறுப்பினர்களின் எண்ணிக்கை", "zh": "家庭人口数" },
+    "monthlyIncome": { "ms": "Anggaran Pendapatan Bulanan (RM)", "en": "Estimated Monthly Income (RM)", "ta": "மாதாந்திர வருமானம் (RM)", "zh": "家庭月收入约（RM）" },
+    "situation": { "ms": "Terangkan Situasi & Keperluan Anda", "en": "Describe Your Situation & Needs", "ta": "உங்கள் நிலைமை மற்றும் தேவைகளை விவரிக்கவும்", "zh": "请说明您的情况与需求" },
+    "feedbackType": { "ms": "Jenis Maklum Balas", "en": "Feedback Type", "ta": "கருத்து வகை", "zh": "反馈类型" },
+    "typeReview": { "ms": "Ulasan / Penghargaan", "en": "Review / Appreciation", "ta": "கருத்து / பாராட்டு", "zh": "好评 / 感谢" },
+    "typeComplaint": { "ms": "Aduan / Cadangan Penambahbaikan", "en": "Complaint / Improvement Suggestion", "ta": "புகார் / மேம்பாட்டு பரிந்துரை", "zh": "投诉 / 改进建议" },
+    "rating": { "ms": "Penilaian (1-5 Bintang)", "en": "Rating (1-5 Stars)", "ta": "மதிப்பீடு (1-5 நட்சத்திரங்கள்)", "zh": "评分（1-5星）" },
+    "message": { "ms": "Mesej / Butiran", "en": "Message / Details", "ta": "செய்தி / விவரங்கள்", "zh": "留言 / 详细内容" },
+    "submitVolunteer": { "ms": "Hantar Pendaftaran Sukarelawan", "en": "Submit Volunteer Registration", "ta": "தன்னார்வலர் பதிவைச் சமர்ப்பிக்கவும்", "zh": "提交志工报名" },
+    "submitAssistance": { "ms": "Hantar Permohonan Bantuan", "en": "Submit Assistance Application", "ta": "உதவி விண்ணப்பத்தைச் சமர்ப்பிக்கவும்", "zh": "提交援助申请" },
+    "submitFeedback": { "ms": "Hantar Aduan / Ulasan", "en": "Submit Complaint / Review", "ta": "புகார் / கருத்தைச் சமர்ப்பிக்கவும்", "zh": "提交投诉或评价" },
+    "successTitle": { "ms": "Rekod Berjaya Disediakan!", "en": "Record Successfully Prepared!", "ta": "பதிவு வெற்றிகரமாகத் தயாரிக்கப்பட்டது!", "zh": "记录已成功生成！" },
+    "refLabel": { "ms": "No. Rujukan:", "en": "Reference No:", "ta": "குறிப்பு எண்:", "zh": "参考编号：" },
+    "sendWhatsapp": { "ms": "Hantar Terus ke WhatsApp Kami", "en": "Send Directly via WhatsApp", "ta": "எங்கள் வாட்ஸ்அப்பிற்கு நேரடியாக அனுப்பவும்", "zh": "直接通过 WhatsApp 发送" },
+    "sendEmail": { "ms": "Hantar Melalui E-mel", "en": "Send via Email", "ta": "மின்னஞ்சல் மூலம் அனுப்பவும்", "zh": "通过电邮发送" },
+    "validationError": {
+      "ms": "Sila lengkapkan semua ruangan wajib yang bertanda (*).",
+      "en": "Please complete all required fields marked with (*).",
+      "ta": "(*) குறியிடப்பட்ட அனைத்து கட்டாயப் புலங்களையும் நிரப்பவும்.",
+      "zh": "请填写所有标有 (*) 的必填栏位。"
+    }
+  },
+  "donateModal": {
+    "title": { "ms": "Maklumat Sumbangan & Derma", "en": "Donation & Contribution Details", "ta": "நன்கொடை விவரங்கள்", "zh": "捐款与汇款资料" },
+    "subtitle": {
+      "ms": "Setiap sumbangan anda disalurkan terus kepada golongan yang memerlukan.",
+      "en": "Every contribution goes directly to families and individuals in need.",
+      "ta": "உங்கள் ஒவ்வொரு பங்களிப்பும் தேவைப்படும் குடும்பங்களுக்கு நேரடியாகச் சென்றடைகிறது.",
+      "zh": "您的每一份善款都将直接用于帮助有需要的家庭与个人。"
+    },
+    "bankName": { "ms": "Nama Bank", "en": "Bank Name", "ta": "வங்கிப் பெயர்", "zh": "银行名称" },
+    "accountName": { "ms": "Nama Akaun", "en": "Account Name", "ta": "கணக்குப் பெயர்", "zh": "户口名称" },
+    "accountNumber": { "ms": "No. Akaun", "en": "Account Number", "ta": "கணக்கு எண்", "zh": "银行账号" },
+    "copyBtn": { "ms": "Salin No. Akaun", "en": "Copy Account No.", "ta": "கணக்கு எண்ணை நகலெடுக்கவும்", "zh": "复制账号" },
+    "copied": { "ms": "Disalin!", "en": "Copied!", "ta": "நகலெடுக்கப்பட்டது!", "zh": "已复制！" },
+    "close": { "ms": "Tutup", "en": "Close", "ta": "மூடு", "zh": "关闭" }
+  },
+  "footer": {
+    "quickLinks": { "ms": "Pautan Pantas", "en": "Quick Links", "ta": "விரைவு இணைப்புகள்", "zh": "快速链接" },
+    "socialTitle": { "ms": "Media Sosial Rasmi", "en": "Official Social Media", "ta": "அதிகாரப்பூர்வ சமூக ஊடகம்", "zh": "官方社交媒体" },
+    "contactTitle": { "ms": "Hubungi Kami", "en": "Contact Us", "ta": "தொடர்பு கொள்ள", "zh": "联系我们" },
+    "rights": {
+      "ms": "Hak Cipta Terpelihara. Dibina untuk komuniti yang prihatin.",
+      "en": "All Rights Reserved. Built for a caring community.",
+      "ta": "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை. அக்கறையுள்ள சமூகத்திற்காக உருவாக்கப்பட்டது.",
+      "zh": "版权所有。为关爱社区而建。"
+    }
+  }
+}
